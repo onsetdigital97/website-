@@ -14,7 +14,7 @@
   "addressRegion": "Bayern",
   "addressCountry": "Deutschland",
   "serviceArea": "DACH-Raum (Deutschland, Österreich, Schweiz)",
-  "legalForm": "[Platzhalter: Rechtsform – vermutlich Einzelunternehmen, bitte bestätigen]",
+  "legalForm": "Einzelunternehmen",
   "linkedin": "[Platzhalter: LinkedIn-Profil-URL]",
   "primaryNav": [
     { "label": "Leistungen", "url": "/leistungen/", "hasChildren": true },
