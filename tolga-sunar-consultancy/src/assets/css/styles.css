@@ -705,6 +705,11 @@ p { max-width: 68ch; }
   display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1rem; border-radius: var(--radius-sm);
   border: 1px dashed var(--c-line); font-size: 0.85rem; color: var(--c-ink-500); background: var(--c-offwhite-200);
 }
+.badge--verified {
+  border: 1px solid var(--c-petrol-500); color: var(--c-petrol-700); background: var(--c-petrol-100);
+  font-weight: 600; text-decoration: none; transition: background 0.15s ease, border-color 0.15s ease;
+}
+.badge--verified:hover { background: #d7e9e9; border-color: var(--c-petrol-600); }
 
 /* --------------------------------------------------------------------------
    Funding / BAFA
